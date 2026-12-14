@@ -33,9 +33,32 @@
       font-size: 14px;
       margin-bottom: 24px;
     }
+  
+    body {overflow-wrap:anywhere}
+    nav {display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid #ddd;padding-bottom:16px}
+    nav a {padding:10px 12px;color:#194f90;text-decoration:none;border-radius:10px}
+    nav a:hover,nav a:focus-visible {text-decoration:underline}
+    nav a[aria-current] {background:#13244a;color:white}
+    article {scroll-margin-top:110px}
+    article:not(#en) {display:none}
+    body:has(article:target) article#en:not(:target) {display:none}
+    article:target {display:block!important}
+    html.ready body main article[id] {display:none!important}
+    html.ready body main article[id].active {display:block!important}
+    @media(max-width:480px){body{padding:18px 16px}nav a{padding:9px}h1{font-size:24px}}
   </style>
 </head>
 <body>
+<nav aria-label="Language" lang="en">
+<a href="?lang=en#en" hreflang="en" lang="en">English</a>
+<a href="?lang=tr#tr" hreflang="tr" lang="tr">Türkçe</a>
+<a href="?lang=es#es" hreflang="es" lang="es">Español</a>
+<a href="?lang=de#de" hreflang="de" lang="de">Deutsch</a>
+<a href="?lang=ja#ja" hreflang="ja" lang="ja">日本語</a>
+<a href="?lang=zh#zh" hreflang="zh" lang="zh">简体中文</a>
+</nav>
+<main>
+<article id="en" lang="en">
 <h1>Privacy Policy — Echo: Reflection</h1>
 <div class="date">Effective date: June 8, 2026</div>
 
@@ -143,5 +166,315 @@ date.
 <p>
 umutcorut@gmail.com
 </p>
+</article>
+<article id="tr" lang="tr">
+<h1>Gizlilik Politikası — Echo: Reflection</h1>
+<div class="date">Yürürlük tarihi 8 Haziran 2026</div>
+
+<h2>Özet</h2>
+<p>Echo: Reflection hesap açmanı istemez. Adın, e-posta adresin veya telefon numaran gibi kişisel bilgileri sormaz. Bulmaca ilerlemen ve ayarların cihazında kalır. Echo, uygulamayı ücretsiz sunabilmek için Google AdMob üzerinden isteğe bağlı ödüllü reklamlar gösterir. Google’ın reklam SDK’sı aşağıda açıklanan bazı cihaz ve kullanım verilerini toplar.</p>
+
+<h2>Toplamadığımız bilgiler</h2>
+<ul>
+  <li>Hesap açman veya oturum açman gerekmez.</li>
+  <li>Adını, e-posta adresini, telefon numaranı veya posta adresini toplamayız.</li>
+  <li>Kişilerine, fotoğraflarına veya mikrofonuna erişmeyiz.</li>
+</ul>
+
+<h2>Reklamlar (Google AdMob)</h2>
+<p>Echo, örneğin oyuna devam etmek için izleyebileceğin isteğe bağlı ödüllü reklamları Google AdMob üzerinden gösterir. Google Mobile Ads SDK, reklamları sunmak ve performanslarını ölçmek için aşağıdaki verileri toplayıp işleyebilir.</p>
+<ul>
+  <li>Reklam tanımlayıcısı (IDFA) dahil cihaz tanımlayıcıları</li>
+  <li>IP adresinden çıkarılan yaklaşık konum</li>
+  <li>Sana gösterilen reklamlar ve bunlarla etkileşimlerin gibi reklam verileri</li>
+  <li>Uygulama kullanımı ve ürünle etkileşim verileri</li>
+  <li>Çökme ve performans bilgileri gibi tanılama verileri</li>
+</ul>
+<p>Bu veriler üçüncü taraf reklamları, reklam ölçümü, analiz ve izin verirsen reklamların kişiselleştirilmesi için kullanılır. Bu faaliyetlerin bir kısmı Apple’ın tanımına göre “takip” sayılır. Google ve reklam iş ortakları bu verileri cihaz kimliğinle ilişkilendirebilir. Google, bu verileri işlerken bağımsız bir taraf olarak hareket eder. <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google iş ortağı politikaları</a></p>
+
+<h2>Uygulama Takibinde Şeffaflık ve tercihlerin</h2>
+<p>Echo, iOS’te takipten önce Apple’ın Uygulama Takibinde Şeffaflık istemiyle iznini sorar. İzin vermeyebilir ve tercihini istediğin zaman iOS’te Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin. İzin vermezsen kişiselleştirilmemiş reklamlar görmeye devam edebilirsin. Reklam tanımlayıcını iOS ayarlarından da sıfırlayabilirsin. Bölgene bağlı olarak ek gizlilik hakların olabilir. Aşağıdaki adresten bize ulaşabilirsin.</p>
+
+<h2>Uygulama içi satın almalar</h2>
+<p>Echo, oyunun tamamını açmak için isteğe bağlı, tek seferlik bir satın alma sunar. İşlemi App Store üzerinden Apple gerçekleştirir. Ödeme bilgilerini uygulama dışında girersin. Geliştirici bu bilgileri hiçbir zaman almaz veya saklamaz.</p>
+
+<h2>Cihazında kalan bilgiler</h2>
+<p>Bulmaca ilerlemen, seri sayın, yıldızların, ayarların ve diğer oyun verilerin Apple’ın standart depolama API’leriyle cihazında saklanır. Bu veriler geliştiriciye iletilmez. Uygulamayı silersen veriler de silinir.</p>
+
+<h2>Paylaşım</h2>
+<p>Paylaşım isteğe bağlıdır. Paylaşmayı seçtiğinde uygulama bir görsel oluşturur ve cihazının sistem paylaşım menüsüne aktarır. Nereye göndereceğini sen belirlersin. Uygulama paylaşılan içeriği almaz veya takip etmez.</p>
+
+<h2>Game Center</h2>
+<p>Cihazında Game Center açıksa uygulama, başarımları açmak ve ilerlemeni cihazların arasında eşzamanlamak için Apple’ın Game Center hizmetlerini kullanabilir. Bu iletişim doğrudan cihazın ile Apple arasında gerçekleşir.</p>
+
+<h2>Üçüncü taraf hizmetleri</h2>
+<ul>
+  <li>Google AdMob (Google Mobile Ads SDK) reklamları gösterir, performanslarını ölçer ve yukarıda açıklanan verileri işler.</li>
+  <li>Apple StoreKit uygulama içi satın almaları gerçekleştirir.</li>
+  <li>Apple Game Center başarımları ve cihazlar arasında ilerleme eşzamanlamasını destekler (isteğe bağlı).</li>
+</ul>
+
+<h2>Çocukların gizliliği</h2>
+<p>Echo: Reflection genel kitleye yöneliktir ve 13 yaşından küçük çocukları hedeflemez. Takip kullanabilen reklamlar gösterdiği için çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun reklam hizmetleri aracılığıyla bilgi verdiğini düşünüyorsan lütfen bize ulaş.</p>
+
+<h2>Politika değişiklikleri</h2>
+<p>Politika değişirse güncellemeler yeni yürürlük tarihiyle birlikte bu sayfada yayımlanır.</p>
+
+<h2>İletişim</h2>
+<p>
+umutcorut@gmail.com
+</p>
+</article>
+<article id="es" lang="es">
+<h1>Política de privacidad — Echo: Reflection</h1>
+<div class="date">Vigente desde el 8 de junio de 2026</div>
+
+<h2>Resumen</h2>
+<p>Echo: Reflection no requiere una cuenta ni te pide datos personales como tu nombre, correo electrónico o teléfono. Tu progreso y tus ajustes se guardan en tu dispositivo. Para mantener la aplicación gratuita, Echo muestra anuncios opcionales con recompensa a través de Google AdMob. El SDK publicitario de Google recopila algunos datos del dispositivo y de uso que se detallan a continuación.</p>
+
+<h2>Información que no recopilamos</h2>
+<ul>
+  <li>No necesitas crear una cuenta ni iniciar sesión.</li>
+  <li>No recopilamos tu nombre, correo electrónico, teléfono ni dirección postal.</li>
+  <li>No accedemos a tus contactos, fotos ni micrófono.</li>
+</ul>
+
+<h2>Publicidad (Google AdMob)</h2>
+<p>Echo utiliza Google AdMob para mostrar anuncios opcionales con recompensa. Por ejemplo, puedes ver un anuncio para seguir jugando. Para mostrar y medir los anuncios, el SDK de anuncios de Google para móviles puede recopilar y tratar los siguientes datos.</p>
+<ul>
+  <li>Identificadores del dispositivo, incluido el identificador de publicidad (IDFA)</li>
+  <li>Ubicación aproximada deducida de tu dirección IP</li>
+  <li>Datos publicitarios, como los anuncios que ves y tus interacciones con ellos</li>
+  <li>Datos de uso de la aplicación e interacción con el producto</li>
+  <li>Datos de diagnóstico, como información sobre cierres inesperados y rendimiento</li>
+</ul>
+<p>Estos datos se usan para publicidad de terceros, medición de anuncios, análisis y, si lo permites, personalización de anuncios. Parte de esta actividad se considera «rastreo» según la definición de Apple. Google y sus socios publicitarios pueden vincular los datos con la identidad de tu dispositivo. Google actúa de forma independiente en este tratamiento. <a href="https://policies.google.com/privacy">Política de privacidad de Google</a> · <a href="https://policies.google.com/technologies/partner-sites">Políticas de Google para socios</a></p>
+
+<h2>Transparencia en el rastreo de las apps y tus opciones</h2>
+<p>En iOS, Echo solicita tu permiso antes de rastrearte mediante el aviso de transparencia en el rastreo de Apple. Puedes denegarlo y cambiar tu decisión en cualquier momento en Ajustes → Privacidad y seguridad → Rastreo. Si no lo autorizas, es posible que sigas viendo anuncios no personalizados. También puedes restablecer el identificador de publicidad en los ajustes de iOS. Según tu región, puedes tener otros derechos de privacidad. Puedes escribirnos a la dirección indicada al final.</p>
+
+<h2>Compras dentro de la aplicación</h2>
+<p>Echo ofrece una compra única opcional para desbloquear el juego completo. Apple procesa las compras a través del App Store. Introduces los datos de pago fuera de la aplicación. El desarrollador nunca los recibe ni los almacena.</p>
+
+<h2>Datos que permanecen en tu dispositivo</h2>
+<p>El progreso, la racha, las estrellas, los ajustes y otros datos de la partida se guardan localmente mediante las API de almacenamiento estándar de Apple. No se envían al desarrollador. Al eliminar la aplicación también se eliminan esos datos.</p>
+
+<h2>Compartir</h2>
+<p>Compartir es opcional. Cuando decides hacerlo, la aplicación genera una imagen y la pasa al menú del sistema para compartir. Tú eliges adónde enviarla. La aplicación no recibe ni rastrea el contenido compartido.</p>
+
+<h2>Game Center</h2>
+<p>Si tienes Game Center activado, la aplicación puede usar los servicios de Game Center de Apple para desbloquear logros y sincronizar tu progreso entre dispositivos. La comunicación se realiza directamente entre tu dispositivo y Apple.</p>
+
+<h2>Servicios de terceros</h2>
+<ul>
+  <li>Google AdMob (Google Mobile Ads SDK) muestra y mide anuncios y trata los datos descritos anteriormente.</li>
+  <li>Apple StoreKit procesa las compras dentro de la aplicación.</li>
+  <li>Apple Game Center permite desbloquear logros y sincronizar el progreso entre dispositivos (opcional).</li>
+</ul>
+
+<h2>Privacidad de los menores</h2>
+<p>Echo: Reflection es una aplicación para el público general y no se dirige a menores de 13 años. Como muestra anuncios que pueden utilizar el rastreo, no está destinada a niños. No recopilamos deliberadamente datos personales de niños. Si crees que un niño ha facilitado información a través de los servicios publicitarios, ponte en contacto con nosotros.</p>
+
+<h2>Cambios en esta política</h2>
+<p>Si cambia esta política, publicaremos los cambios en esta página con una nueva fecha de entrada en vigor.</p>
+
+<h2>Contacto</h2>
+<p>
+umutcorut@gmail.com
+</p>
+</article>
+<article id="de" lang="de">
+<h1>Datenschutzerklärung — Echo: Reflection</h1>
+<div class="date">Gültig ab 8. Juni 2026</div>
+
+<h2>Überblick</h2>
+<p>Für Echo: Reflection brauchst du kein Konto. Die App fragt dich weder nach deinem Namen noch nach deiner E-Mail-Adresse, Telefonnummer oder anderen personenbezogenen Angaben. Dein Spielfortschritt und deine Einstellungen bleiben auf deinem Gerät. Damit die App kostenlos angeboten werden kann, zeigt Echo über Google AdMob freiwillige Werbung mit Belohnung. Das Werbe-SDK von Google erfasst dabei bestimmte Geräte- und Nutzungsdaten, die unten beschrieben sind.</p>
+
+<h2>Was wir nicht erfassen</h2>
+<ul>
+  <li>Du musst weder ein Konto erstellen noch dich anmelden.</li>
+  <li>Wir erfassen weder Namen noch E-Mail-Adressen, Telefonnummern oder Postanschriften.</li>
+  <li>Wir greifen nicht auf deine Kontakte, Fotos oder dein Mikrofon zu.</li>
+</ul>
+
+<h2>Werbung (Google AdMob)</h2>
+<p>Echo bietet über Google AdMob freiwillige Werbung mit Belohnung an. Du kannst dir zum Beispiel eine Anzeige ansehen, um weiterzuspielen. Um Anzeigen auszuliefern und ihre Wirkung zu messen, kann das Google Mobile Ads SDK folgende Daten erfassen und verarbeiten.</p>
+<ul>
+  <li>Gerätekennungen einschließlich der Werbekennung (IDFA)</li>
+  <li>Ungefährer Standort anhand deiner IP-Adresse</li>
+  <li>Werbedaten, etwa welche Anzeigen du siehst und wie du mit ihnen interagierst</li>
+  <li>Daten zur App-Nutzung und zur Interaktion mit dem Produkt</li>
+  <li>Diagnosedaten, etwa zu Abstürzen und zur Leistung</li>
+</ul>
+<p>Diese Daten werden für Werbung Dritter, zur Messung der Werbewirkung, für Analysen und mit deiner Zustimmung zur Personalisierung von Anzeigen verwendet. Ein Teil dieser Aktivitäten gilt nach Apples Definition als „Tracking“. Google und seine Werbepartner können diese Daten mit deiner Geräteidentität verknüpfen. Google handelt bei der Verarbeitung als eigenständige Partei. <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a> · <a href="https://policies.google.com/technologies/partner-sites">Google-Richtlinien für Partner</a></p>
+
+<h2>App Tracking Transparency und deine Wahlmöglichkeiten</h2>
+<p>Unter iOS bittet dich Echo vor dem Tracking über Apples Systemdialog „App Tracking Transparency“ um Erlaubnis. Du kannst diese verweigern und deine Wahl jederzeit unter Einstellungen → Datenschutz &amp; Sicherheit → Tracking ändern. Auch ohne Zustimmung kannst du weiterhin nicht personalisierte Werbung sehen. In den iOS-Einstellungen kannst du außerdem deine Werbekennung zurücksetzen. Je nach Region hast du möglicherweise weitere Datenschutzrechte. Du erreichst uns unter der unten angegebenen Adresse.</p>
+
+<h2>In-App-Käufe</h2>
+<p>Mit einem optionalen einmaligen Kauf kannst du das gesamte Spiel freischalten. Apple wickelt Käufe über den App Store ab. Du gibst deine Zahlungsdaten außerhalb der App ein. Der Entwickler erhält und speichert diese Daten zu keinem Zeitpunkt.</p>
+
+<h2>Was auf deinem Gerät bleibt</h2>
+<p>Spielfortschritt, Serienlänge, Sterne, Einstellungen und weitere Spielstände werden über die Standard-Speicher-APIs von Apple lokal auf deinem Gerät gespeichert. Sie werden nicht an den Entwickler übertragen. Wenn du die App löschst, werden diese Daten ebenfalls gelöscht.</p>
+
+<h2>Teilen</h2>
+<p>Die Teilen-Funktion ist optional. Wenn du sie nutzt, erstellt die App ein Bild und übergibt es an das Teilen-Menü deines Geräts. Du bestimmst das Ziel. Die App empfängt oder verfolgt geteilte Inhalte nicht.</p>
+
+<h2>Game Center</h2>
+<p>Wenn Game Center aktiviert ist, kann die App Apples Game Center nutzen, um Erfolge freizuschalten und deinen Fortschritt auf deinen Geräten zu synchronisieren. Die Kommunikation findet direkt zwischen deinem Gerät und Apple statt.</p>
+
+<h2>Dienste Dritter</h2>
+<ul>
+  <li>Google AdMob (Google Mobile Ads SDK) liefert Werbung aus, misst ihre Wirkung und verarbeitet die oben genannten Daten.</li>
+  <li>Apple StoreKit wickelt In-App-Käufe ab.</li>
+  <li>Apple Game Center ermöglicht Erfolge und die geräteübergreifende Synchronisation des Fortschritts (optional).</li>
+</ul>
+
+<h2>Datenschutz für Kinder</h2>
+<p>Echo: Reflection richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren. Da die App Werbung zeigt, die Tracking verwenden kann, ist sie nicht für Kinder bestimmt. Wir erfassen wissentlich keine personenbezogenen Daten von Kindern. Bitte kontaktiere uns, wenn du vermutest, dass ein Kind über die Werbedienste Informationen übermittelt hat.</p>
+
+<h2>Änderungen dieser Erklärung</h2>
+<p>Bei Änderungen veröffentlichen wir die aktualisierte Erklärung mit einem neuen Gültigkeitsdatum auf dieser Seite.</p>
+
+<h2>Kontakt</h2>
+<p>
+umutcorut@gmail.com
+</p>
+</article>
+<article id="ja" lang="ja">
+<h1>プライバシーポリシー — Echo: Reflection</h1>
+<div class="date">施行日　2026年6月8日</div>
+
+<h2>概要</h2>
+<p>Echo: Reflection はアカウントの作成を必要とせず、氏名、メールアドレス、電話番号などの個人情報の入力も求めません。パズルの進行状況や設定は端末に保存されます。アプリを無料で提供するため、Echo は Google AdMob を通じて任意で視聴できるリワード広告を表示します。Google の広告 SDK は、以下の端末情報や利用データの一部を収集します。</p>
+
+<h2>収集しない情報</h2>
+<ul>
+  <li>アカウント作成やログインは不要です。</li>
+  <li>氏名、メールアドレス、電話番号、住所は収集しません。</li>
+  <li>連絡先、写真、マイクにはアクセスしません。</li>
+</ul>
+
+<h2>広告（Google AdMob）</h2>
+<p>Echo は Google AdMob を利用し、任意で視聴できるリワード広告を表示します。たとえば、広告を見るとプレイを続けられます。広告の配信や効果測定のため、Google Mobile Ads SDK は次のデータを収集、処理する場合があります。</p>
+<ul>
+  <li>広告識別子（IDFA）を含む端末識別子</li>
+  <li>IP アドレスから推定されるおおよその位置情報</li>
+  <li>表示された広告やその広告に対する操作などの広告データ</li>
+  <li>アプリの使用状況や製品の操作に関するデータ</li>
+  <li>クラッシュやパフォーマンスに関する情報などの診断データ</li>
+</ul>
+<p>これらのデータは第三者の広告、広告効果の測定、分析に利用されます。許可した場合は広告のパーソナライズにも利用されます。一部の処理は Apple が定義する「トラッキング」に該当し、Google とその広告パートナーがデータを端末の識別情報に関連付ける場合があります。Google は独立した立場でこの処理を行います。<a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a> · <a href="https://policies.google.com/technologies/partner-sites">Google のパートナー向けポリシー</a></p>
+
+<h2>アプリのトラッキングの透明性と選択肢</h2>
+<p>iOS では、Echo はトラッキングの前に Apple の App Tracking Transparency のダイアログで許可を求めます。許可しないこともできます。設定はいつでも iOS の「設定」→「プライバシーとセキュリティ」→「トラッキング」で変更できます。許可しない場合も、パーソナライズされていない広告が表示されることがあります。広告識別子は iOS の設定からリセットすることもできます。地域によっては、追加のプライバシー権が認められる場合があります。お問い合わせは下記の連絡先までお願いします。</p>
+
+<h2>アプリ内課金</h2>
+<p>Echo では任意の買い切り購入でゲーム全体のロックを解除できます。購入は Apple が App Store を通じて処理します。お支払い情報はアプリの外で入力され、開発者が受け取ったり保存したりすることはありません。</p>
+
+<h2>端末に保存される情報</h2>
+<p>パズルの進行状況、連続記録、星、設定、その他のゲームの状態は Apple 標準の保存 API を使って端末内に保存されます。これらのデータは開発者に送信されません。アプリを削除するとデータも削除されます。</p>
+
+<h2>共有機能</h2>
+<p>共有は任意です。共有を選ぶと、アプリが画像を生成して端末の共有シートに渡します。送信先はご自身で選べます。アプリが共有内容を受け取ったり追跡したりすることはありません。</p>
+
+<h2>Game Center</h2>
+<p>端末で Game Center が有効になっている場合、アプリは Apple の Game Center を利用して達成項目のロックを解除したり、端末間で進行状況を同期したりすることがあります。通信は端末と Apple の間で直接行われます。</p>
+
+<h2>第三者のサービス</h2>
+<ul>
+  <li>Google AdMob（Google Mobile Ads SDK）は広告を配信し、その効果を測定し、上記のデータを処理します。</li>
+  <li>Apple StoreKit はアプリ内購入を処理します。</li>
+  <li>Apple Game Center は達成項目と端末間での進行状況の同期に対応します（任意）。</li>
+</ul>
+
+<h2>お子様のプライバシー</h2>
+<p>Echo: Reflection は一般向けのアプリであり、13歳未満のお子様を対象としていません。トラッキングを利用する可能性のある広告を表示するため、お子様向けではありません。お子様の個人情報をそれと知りながら収集することはありません。お子様が広告サービスを通じて情報を提供した可能性がある場合は、ご連絡ください。</p>
+
+<h2>本ポリシーの変更</h2>
+<p>本ポリシーを変更する場合は、新しい施行日とともに変更内容をこのページに掲載します。</p>
+
+<h2>お問い合わせ</h2>
+<p>
+umutcorut@gmail.com
+</p>
+</article>
+<article id="zh" lang="zh">
+<h1>隐私政策 — Echo: Reflection</h1>
+<div class="date">生效日期为 2026 年 6 月 8 日</div>
+
+<h2>概述</h2>
+<p>Echo: Reflection 无需注册账号，也不会要求你提供姓名、电子邮箱或电话号码等个人信息。解谜进度和设置保存在你的设备上。为了免费提供应用，Echo 通过 Google AdMob 展示可自愿观看的激励广告。Google 的广告 SDK 会收集下文所述的部分设备和使用数据。</p>
+
+<h2>我们不收集的信息</h2>
+<ul>
+  <li>无需创建账号或登录。</li>
+  <li>我们不收集姓名、电子邮箱、电话号码或邮寄地址。</li>
+  <li>我们不会访问你的通讯录、照片或麦克风。</li>
+</ul>
+
+<h2>广告（Google AdMob）</h2>
+<p>Echo 使用 Google AdMob 展示可自愿观看的激励广告。例如，你可以观看广告以继续游戏。为了投放广告并衡量广告效果，Google 移动广告 SDK 可能会收集和处理以下数据。</p>
+<ul>
+  <li>设备标识符，包括广告标识符（IDFA）</li>
+  <li>根据 IP 地址推断的大致位置</li>
+  <li>广告数据，例如向你展示的广告以及你与广告的互动</li>
+  <li>应用使用情况和产品互动数据</li>
+  <li>诊断数据，例如崩溃和性能信息</li>
+</ul>
+<p>这些数据用于第三方广告、广告效果衡量和分析。经你许可后，还可用于个性化广告。根据 Apple 的定义，其中部分活动属于“跟踪”。Google 及其广告合作伙伴可能将这些数据与你的设备身份关联。Google 作为独立方进行此类处理。<a href="https://policies.google.com/privacy">Google 隐私政策</a> · <a href="https://policies.google.com/technologies/partner-sites">Google 合作伙伴政策</a></p>
+
+<h2>应用跟踪透明度和你的选择</h2>
+<p>在 iOS 上，Echo 会在跟踪前通过 Apple 的应用跟踪透明度提示征求你的许可。你可以拒绝，也可以随时前往 iOS 的“设置”→“隐私与安全性”→“跟踪”更改选择。即使你不允许跟踪，也可能继续看到非个性化广告。你还可以在 iOS 设置中重置广告标识符。根据所在地区，你可能享有其他隐私权利。你可以通过下方邮箱联系我们。</p>
+
+<h2>应用内购买</h2>
+<p>Echo 提供可选的一次性购买，用于解锁完整游戏。Apple 通过 App Store 处理购买交易。付款信息在应用外输入，开发者不会收到或存储这些信息。</p>
+
+<h2>保存在设备上的信息</h2>
+<p>解谜进度、连续记录、星星、设置和其他游戏状态通过 Apple 的标准存储 API 保存在你的设备本地。这些数据不会发送给开发者。删除应用时，这些数据也会一并删除。</p>
+
+<h2>分享功能</h2>
+<p>分享功能可自由选择使用。选择分享时，应用会生成一张图片并将其传递给设备的系统分享菜单。你可以决定发送到哪里。应用不会接收或跟踪分享的内容。</p>
+
+<h2>Game Center</h2>
+<p>如果设备已启用 Game Center，应用可能会使用 Apple 的 Game Center 服务解锁成就并在设备之间同步进度。这些通信直接在你的设备和 Apple 之间进行。</p>
+
+<h2>第三方服务</h2>
+<ul>
+  <li>Google AdMob（Google 移动广告 SDK）投放广告、衡量广告效果并处理上述数据。</li>
+  <li>Apple StoreKit 处理应用内购买。</li>
+  <li>Apple Game Center 支持成就和跨设备进度同步（可选）。</li>
+</ul>
+
+<h2>儿童隐私</h2>
+<p>Echo: Reflection 面向普通用户，不以 13 岁以下儿童为目标用户。由于应用展示的广告可能使用跟踪技术，本应用不面向儿童。我们不会在知情的情况下收集儿童的个人信息。如果你认为有儿童通过广告服务提供了信息，请联系我们。</p>
+
+<h2>政策变更</h2>
+<p>如本政策发生变更，我们会在此页面公布更新内容和新的生效日期。</p>
+
+<h2>联系方式</h2>
+<p>
+umutcorut@gmail.com
+</p>
+</article>
+</main>
+<script>
+function syncLanguage() {
+  const codes = ['en','tr','es','de','ja','zh'];
+  const url = new URL(location.href);
+  const lang = [location.hash.slice(1), url.searchParams.get('lang'), ...(navigator.languages || [navigator.language])]
+    .map(value => (value || '').toLowerCase().split('-')[0]).find(code => codes.includes(code)) || 'en';
+  document.documentElement.lang = lang;
+  document.querySelectorAll('article').forEach(section => section.classList.toggle('active',section.id === lang));
+  document.querySelectorAll('nav a').forEach(a => {
+    if (a.lang === lang) a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  });
+  document.title = document.querySelector('article.active h1').textContent;
+  document.documentElement.classList.add('ready');
+}
+syncLanguage();
+window.addEventListener('hashchange',syncLanguage);
+</script>
 </body>
 </html>
